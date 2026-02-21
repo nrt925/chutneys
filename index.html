@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chutneys</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #964B00;
+            --secondary-color: #F7F7F7;
+            --accent-color: #FFC107;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--secondary-color);
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-between;
+        }
+        nav ul li {
+            margin-right: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .hero {
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1600x900/?south-indian-food');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .hero .rating {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero .rating i {
+            color: var(--accent-color);
+        }
+        .hero .cta {
+            margin-top: 2rem;
+        }
+        .hero .cta button {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .about, .services, .booking, .contact {
+            padding: 4rem 2rem;
+        }
+        .about h2, .services h2, .booking h2, .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .services ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .services li {
+            margin-bottom: 1rem;
+        }
+        .services li::before {
+            content: "\2022";
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        form label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        form input, form select {
+            width: 100%;
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+        }
+        form button[type="submit"] {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .contact iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+        }
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: #fff;
+            padding: 1rem;
+            border-radius: 50%;
+            text-decoration: none;
+        }
+        footer {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin-right: 0;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s, transform 0.5s;
+        }
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="home" class="hero">
+        <div class="fade-in">
+            <h1>Chutneys</h1>
+            <p>Relaxed vegetarian restaurant dishing up traditional Indian & Chinese dishes</p>
+            <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>4.1/5 (18113 reviews)</span>
+            </div>
+            <div class="cta">
+                <button>Order Now</button>
+                <button>Book a Table</button>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Chutneys is a relaxed vegetarian restaurant serving traditional Indian and Chinese dishes in a warm and inviting atmosphere.</p>
+    </section>
+    <section id="services" class="services">
+        <h2>Our Menu</h2>
+        <ul>
+            <li>Idli</li>
+            <li>Dosa</li>
+            <li>Vada</li>
+            <li>Pongal</li>
+            <li>Biryani</li>
+            <li>Chinese Noodles</li>
+            <li>Vegetable Fried Rice</li>
+            <li>Masala Dosa</li>
+            <li>Rava Idli</li>
+            <li>Uttapam</li>
+        </ul>
+    </section>
+    <section id="booking" class="booking">
+        <h2>Book a Table</h2>
+        <form action="https://formspree.io/f/REPLACE_FORM_ID" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" required>
+            <label for="guests">Guests:</label>
+            <select id="guests" name="guests" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <p>Phone: +91 78939 48484</p>
+        <p>Address: Shilpa Arcade, 8-2-248/A B-1, Ground Floor, Rd Number 3, Banjara Hills, Hyderabad, Telangana 500082, India</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.502047619318!2d78.4475136!3d17.4263226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCSDI1JzM0LjciOiA3OCnCSDI2JzUxLjQi!5e0!3m2!1sen!2sin!4v1633423423423!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+    <a href="https://wa.me/917893948484" class="whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <footer>
+        &copy; 2023 Chutneys. All rights reserved.
+    </footer>
+    <script>
+        const fadeInElements = document.querySelectorAll('.fade-in');
+        window.addEventListener('scroll', () => {
+            fadeInElements.forEach((element) => {
+                const rect = element.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    element.classList.add('show');
+                }
+            });
+        });
+        document.querySelectorAll('nav a').forEach((link) => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                document.querySelector(targetId).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
